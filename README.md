@@ -1,4 +1,5 @@
 # OLED80DOOM
+▶ **[Watch Gameplay Demo on YouTube](https://youtu.be/uYosi9pUMB4)**
 
 [Polski](README_PL.md)
 
